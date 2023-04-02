@@ -15,6 +15,17 @@ API::getServerSettings()->setTitle(string $title);
 ```     
 
 ## Optional methods
+
+Icon is the icon that is displayed on the phisical button, it can either be a texture path, or a url
+```php
+// Icon type can be accessed from constants in the ServerSettings class
+// E.G. ServerSettings::TYPE_PATH or ServerSettings::TYPE_URL
+// Icon data is the actual string of the url or texture path
+API::getServerSettings()->setIcon(int $iconType, string $data);
+```
+![image](https://user-images.githubusercontent.com/61922721/229356421-3b17709b-8424-4e5f-8902-d2ffd56c79dd.png)
+
+
 Lables are just plain text for the user to read
 ```php                       
 API::getServerSettings()->addLabel(string $text);
