@@ -51,3 +51,14 @@ Dropdowns are a way for players to choose between multiple set values using a li
 API::getServerSettings()->addDropdown(string $text, array $options, array $defaultIndex);
 ```
 ![image](https://user-images.githubusercontent.com/61922721/229356043-60539edd-a743-4071-b166-8102bb09bad5.png)
+
+## Getting the data 
+Data is presented in an array that is ordered in the order that you set every field
+```php
+API::getServerSettings()->addToggle(string $text, bool $default);
+
+API::getServerSettings()->setCallable(function (Player $player, array $data = null) : void {
+    if ($data == null) return;
+    $value1 = $data[0]; // Would return a true false value from the toggle
+});
+```
